@@ -22,10 +22,37 @@ header {
   background-color: #1a237e;
   color: white;
   border-radius: 5px;
+  position: relative;
 }
 
 header h1 {
   margin-bottom: 10px;
+}
+
+#auth-controls {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+#user-icon {
+  background: white;
+  color: #1a237e;
+  padding: 8px 10px;
+  font-size: 20px;
+}
+
+#auth-menu {
+  margin-top: 6px;
+  padding: 8px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#auth-menu button {
+  width: 100%;
+  white-space: nowrap;
 }
 
 main {
@@ -190,6 +217,45 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.close-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  color: #333;
+  font-size: 24px;
+  padding: 2px 8px;
+}
+
+.close-button:hover {
+  background: #eee;
 }
 
 footer {
